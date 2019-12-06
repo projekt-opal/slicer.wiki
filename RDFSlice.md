@@ -3,7 +3,7 @@
 ## Original code
 
 * https://bitbucket.org/emarx/rdfslice/src/master/
-* https://github.com/projekt-opal/slicer/tree/rdfslice
+* https://github.com/projekt-opal/slicer/tree/rdfslice (cloned code)
 
 ## Notes
 
