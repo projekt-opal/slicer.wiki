@@ -7,5 +7,5 @@
 
 ## Notes
 
-* The original code repository contains `lib` folder, which contain compiled jar files. These have been removed.
+* The original code repository contains `lib` folders, which contain compiled jar files. These have been removed.
 * The original code re-creates/copies classes of Apache Jena, e.g. `Triples`. These had to be edited.
