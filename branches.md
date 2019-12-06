@@ -1,3 +1,3 @@
 - **master** Current version
-- **rdfslice** Fork of https://bitbucket.org/emarx/rdfslice/src/master/
+- **rdfslice** Clone of https://bitbucket.org/emarx/rdfslice/src/master/
 - **data-investigation** Investigation of RDF structure, e.g. DCAT or LIMBO datasets
