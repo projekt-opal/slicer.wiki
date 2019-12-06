@@ -1,1 +1,2 @@
-Welcome to the slicer wiki!
+- [[branches]] Overview contents of code branches
+- [[RDFSlice]] Notes about the original code
